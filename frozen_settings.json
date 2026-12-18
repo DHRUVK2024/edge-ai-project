@@ -1,0 +1,33 @@
+{
+  "team": 8,
+  "changed": {
+    "gest_cool": 3.5
+  },
+  "baseline": {
+    "word_hop": 10.0,
+    "word_thr": 0.8,
+    "word_need": 2.0,
+    "word_cool": 1.0,
+    "gest_hop": 10.0,
+    "gest_thr": 0.8,
+    "gest_need": 2.0,
+    "gest_cool": 2.0,
+    "awake": 6.0
+  },
+  "final": {
+    "word_hop": 10.0,
+    "word_thr": 0.8,
+    "word_need": 2.0,
+    "word_cool": 1.0,
+    "gest_hop": 10.0,
+    "gest_thr": 0.8,
+    "gest_need": 2.0,
+    "gest_cool": 3.5,
+    "awake": 6.0
+  },
+  "model_sha256": {
+    "model_word.npz": "5349defd46dda3e330975250851e382ea4d8729e82ff75f4366f3b1aebbaee44",
+    "model_gesture.npz": "cae75e3ac7a7e8dbb614d75c0eda8943f75148c2d2a6597b80b9d74626659275"
+  },
+  "day1_confirmation": "run_08_day1_final.json"
+}
