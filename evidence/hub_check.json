@@ -1,0 +1,73 @@
+{
+  "start": {
+    "message": "team 8: battery model via A1 model (loaded from A1_DIR); days left at the start of the day: 30.9",
+    "battery_ok": true
+  },
+  "events": {
+    "visitor": {
+      "reply": "Someone is at the door. Battery: about 29 days left.",
+      "reply_source": "template",
+      "days_left": 28.6,
+      "battery_source": "A1 model (loaded from A1_DIR)",
+      "dnd": false,
+      "notified": true,
+      "timings_ms": {
+        "battery": 0.4,
+        "reply": 0.0,
+        "total": 0.4
+      }
+    },
+    "dnd": {
+      "reply": "Do not disturb is ON: rings and messages are held, urgent visitors still get through. Battery: about 29 days left.",
+      "reply_source": "template",
+      "days_left": 28.6,
+      "battery_source": "A1 model (loaded from A1_DIR)",
+      "dnd": true,
+      "notified": false,
+      "timings_ms": {
+        "battery": 0.3,
+        "reply": 0.0,
+        "total": 0.3
+      }
+    },
+    "ring": {
+      "reply": "A visitor rang, but do not disturb is on: held for later. Battery: about 29 days left.",
+      "reply_source": "template",
+      "days_left": 28.6,
+      "battery_source": "A1 model (loaded from A1_DIR)",
+      "dnd": true,
+      "notified": false,
+      "timings_ms": {
+        "battery": 0.5,
+        "reply": 0.0,
+        "total": 0.6
+      }
+    },
+    "message": {
+      "reply": "A visitor rang, but do not disturb is on: held for later. Battery: about 29 days left.",
+      "reply_source": "template",
+      "days_left": 28.6,
+      "battery_source": "A1 model (loaded from A1_DIR)",
+      "dnd": true,
+      "notified": false,
+      "timings_ms": {
+        "battery": 0.5,
+        "reply": 0.0,
+        "total": 0.6
+      }
+    },
+    "urgent": {
+      "reply": "A visitor says it is URGENT. Please come to the door now. Battery: about 29 days left.",
+      "reply_source": "template",
+      "days_left": 28.6,
+      "battery_source": "A1 model (loaded from A1_DIR)",
+      "dnd": true,
+      "notified": true,
+      "timings_ms": {
+        "battery": 0.6,
+        "reply": 0.0,
+        "total": 0.6
+      }
+    }
+  }
+}
