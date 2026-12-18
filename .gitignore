@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+/scene_*.npz
+/scene_*_truth.json
+.env
