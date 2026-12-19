@@ -1,0 +1,36 @@
+{
+  "word": {
+    "float": {
+      "correct": 69,
+      "total": 72,
+      "bits": 32
+    },
+    "ptq": {
+      "correct": 69,
+      "total": 72,
+      "bits": 8
+    },
+    "qat": {
+      "correct": 69,
+      "total": 72,
+      "bits": 8
+    }
+  },
+  "gesture": {
+    "float": {
+      "correct": 118,
+      "total": 120,
+      "bits": 32
+    },
+    "ptq": {
+      "correct": 119,
+      "total": 120,
+      "bits": 8
+    },
+    "qat": {
+      "correct": 119,
+      "total": 120,
+      "bits": 8
+    }
+  }
+}

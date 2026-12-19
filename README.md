@@ -32,6 +32,16 @@ $Python = (Resolve-Path .venv/Scripts/python.exe).Path
 
 To rerun training in Jupyter, also install `jupyter`. Preserve the supplied exports if you need to reproduce the archived hardware runs. Training writes fresh exports in the working directory.
 
+### Reproduce the report's model comparison
+
+Run the following from the repository root. The script uses the course notebook's training and held-out splits and leaves the shipped model files untouched.
+
+```powershell
+& $Python reproduce_model_comparison.py
+```
+
+The saved comparison counts are in [evidence/model_comparison.json](evidence/model_comparison.json). Gesture PTQ8 and QAT8 each got one more window right than float on the 120-window split. A one-window difference on this split does not establish that quantisation improves accuracy.
+
 ### Upload the sketch
 
 Open `doorbell_system/doorbell_system.ino` in Arduino IDE. The measured runs used Espressif Arduino-ESP32 **3.3.12** and the settings below.
